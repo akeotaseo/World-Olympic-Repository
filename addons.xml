@@ -623,7 +623,7 @@ plugin.video.favourites
   </extension>
 </addon>
 
-<addon id="plugin.program.myselect" name="MySelect" version="20.0.1" provider-name="drinfernoo">
+<addon id="plugin.program.myselect" name="MySelect" version="20.0.3" provider-name="drinfernoo">
     <requires>
         <import addon="script.module.pil" />
         <import addon="script.module.six" />
@@ -669,6 +669,13 @@ plugin.video.favourites
         <website>https://github.com</website>
         <source>https://github.complugin.program.myselect/</source>
         <news>
+20.0.3 (MySelect Custom Edition)
+ - Auto-execute script:// add-ons (xbmc.python.script, e.g. Radio Paradise, Mother Earth Radio) via RunScript() in menu.py
+ - Support both legacy ("content": "addons") and newly added ("content": null) script:// shortcuts
+ - Support browsing, adding, and executing standalone Python (.py) files via RunScript()
+ - Support direct PlayMedia() for pvr:// and video/audio shortcut items
+ - Store groups, widgets, and backups internally inside the add-on directory (folders/)
+ - Keep user-created groups and widgets separate from build files (build_manifest.json) with automatic backup and restore into folders/
 3.7.1 (MySelect Custom Edition)
  - Custom clone of AutoWidget (plugin.program.myselect)
  - Store groups, widgets, and backups internally inside the add-on directory (folders/)
