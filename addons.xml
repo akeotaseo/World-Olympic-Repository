@@ -471,7 +471,7 @@ provider-name="primaeval">
     </extension>
 </addon>
 
-<addon id="plugin.program.downloader19" name="[B][COLOR orange]World Updater - Tools[/COLOR][/B]" version="22.3.5" provider-name="TechNEWSology /Gb-W-AI">
+<addon id="plugin.program.downloader19" name="[B][COLOR orange]World Updater - Tools[/COLOR][/B]" version="22.3.6" provider-name="TechNEWSology /Gb-W-AI">
 	<requires>
 		<import addon="xbmc.python" version="3.0.0"/>
 	</requires>
@@ -2379,7 +2379,7 @@ v1.0.1 (2023-07-28)
 
 <addon
   id="skin.19MatrixWorld"
-  version="4.2.5"
+  version="4.2.6"
   name="Skin World-beta"
   provider-name="Helly,bsoriano,Diggz,Tk,Gb,ML,World,AI">
   <requires>
