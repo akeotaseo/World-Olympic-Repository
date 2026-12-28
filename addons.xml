@@ -2379,7 +2379,7 @@ v1.0.1 (2023-07-28)
 
 <addon
   id="skin.19MatrixWorld"
-  version="4.2.7"
+  version="4.2.8"
   name="Skin World-beta"
   provider-name="Helly,bsoriano,Diggz,Tk,Gb,ML,World,AI">
   <requires>
@@ -2387,7 +2387,7 @@ v1.0.1 (2023-07-28)
   </requires>
   <extension
     point="xbmc.gui.skin"
-    debugging="flase"
+    debugging="false"
     effectslowdown="0.75">
     <res width="1920" height="1080" aspect="16:9" default="true" folder="xml" />
   </extension>
